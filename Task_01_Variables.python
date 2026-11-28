@@ -1,0 +1,48 @@
+# Task 1: Variables and Basic Arithmetic
+
+# 1. Calculate the total price of two items
+price_item1 = 130
+price_item2 = 520
+
+total_price = price_item1 + price_item2
+
+print(f"Total price: {total_price}")
+
+***********************************************************************************************************
+
+
+# 2. Add two numbers and subtract 3
+num_1 = 99
+num_2 = 564
+
+result = (num_1 + num_2) - 3
+
+print(f"Final result: {result}")
+***********************************//////******************///////********************************************
+
+
+# 3. Define city and street
+city = "Ajloun"
+street = "Qalaa Street"
+
+print(f"My city is {city} and my street is {street}")
+
+*/*//*/*/*/*/*/*/*/*/*/*/*/*//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+
+
+# 4. Replace a letter in a string
+fruit = "banana"
+
+fruit = fruit.replace("n", "o")
+
+print(f"Updated fruit: {fruit}")
+
+*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/**/*/*/*/*/*///*/*/*//*/*/*/*/*//*/*/*/*/**//*///*/*/*/*/***/*/*/*/*/*/*/*/*/*
+
+
+# 5. Count character occurrences
+fruit = "banana"
+
+count_a = fruit.count("a")
+
+print(f"The letter 'a' appears {count_a} times")
