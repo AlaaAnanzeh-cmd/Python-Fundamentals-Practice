@@ -1,0 +1,65 @@
+#Create a list of your three favourite movies. 
+#Add another movie to the list using the append() method. 
+#Insert another movie at position 2, then print the updated list.
+
+movies=["Nobody","Extraction","The Dark Knight"]
+print(movies)
+
+
+
+movies.append("fast five")
+print(movies)
+movies.insert(2,'john wick')
+print(movies)
+
+print('*//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/**/*/*/*/*/*/*/*/*/*/*/*/*/')
+
+#Create two lists: one for your favourite foods and one for your favourite drinks. 
+#Combine them into a single list and print it.
+
+favourite_food=['mansaf','shawrma','pizza']
+favourite_drink=['water','coffe','tea']
+favourite_food.extend(favourite_drink)
+print(favourite_food)
+
+print('*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/**/*/*/*/*/')
+
+
+
+#Create a list of 6 different fruits. Print the first 3 fruits using slicing, 
+#then print the last 2 fruits using slicing.
+
+fruit=['apple','banana','mango','orange','kiwi','fig']
+first_three=fruit[:3]
+print(first_three)
+last_fruit=fruit[4:6]
+print(last_fruit)
+
+print('*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/')
+
+
+# Create a list of 8 numbers, where some numbers are repeated.
+# Use the count() method to find how many times a specific number appears in the list, then print the result.
+
+numbers = [10, 55, 99, 58, 10, 36, 102, 58]
+
+number1=10
+number2=58
+
+result=numbers.count(number1)+numbers.count(number2)
+print(result)
+
+
+
+print('*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/**/*/*/*/*/*//*/*/*/*/*/*/*/*/*/*/*/**/')
+
+
+#Create a list of 5 car brands. Remove the third car brand using pop(),
+ #then insert a new car brand at index 2 and print the updated list on one line.
+
+cars=['BMW','MERCEDES','POGATTI','KIA','FERRARI']
+cars.pop(2)
+print(cars)
+cars.insert(2,'Audi')
+print(cars)
+
